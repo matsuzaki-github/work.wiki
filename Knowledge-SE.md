@@ -1,1 +1,1 @@
-Welcome to the work wiki!
+SEノウハウのまとめ
